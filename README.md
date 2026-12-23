@@ -1,6 +1,7 @@
 # Yomitan
 
-> **⚠️ Deprecated:** This repository is deprecated due to a superior successor being developed at [here](https://github.com/AIex7/hoverDict).
+> # ⚠️ Deprecated
+> ### This repository is deprecated due to a superior successor being developed at [here](https://github.com/AIex7/hoverDict).
 
 Yomitan turns your web browser into a tool for building language literacy by helping you read texts that would otherwise be too difficult to tackle in a variety of supported languages.
 
